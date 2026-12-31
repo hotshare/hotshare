@@ -2,6 +2,20 @@
 
 **Share internet without hotspot by QR code.** HotShare shares mobile data or Wi-Fi from an Android phone to nearby Android phones and Windows PCs using Wi-Fi Direct. No root required.
 
+## ⭐ Two popular ways people use HotShare
+
+### 1. ISP restricts hotspot / second-device sharing? Share to your second device with a QR code
+
+If your ISP or mobile plan restricts hotspot sharing or connecting a second device, HotShare lets you share your Android phone's connection to a second device by QR code — no hotspot toggle needed. Just scan the HotShare QR code with the second device to connect. HotShare shares the connection you already have; availability can still depend on your plan, network, and device, so check your provider's terms.
+
+👉 **Guide:** [Share internet to a second device when your ISP restricts sharing](https://hotshare.geniusapps.store/share-internet-second-device-isp-restricted)
+
+### 2. Gulf camp voucher Wi-Fi (Qatar · Dubai · Saudi): split one voucher with your roommates
+
+Living in a camp in Qatar, Dubai, or Saudi Arabia where Wi-Fi is sold by voucher? Roommates can split the cost of one voucher: one Android phone hosts the connection, and the whole room connects by scanning the HotShare QR code — on Android phones and Windows PCs.
+
+👉 **Guide:** [Share camp voucher Wi-Fi in Qatar, Dubai & Saudi](https://hotshare.geniusapps.store/share-camp-wifi-voucher-qatar-dubai-saudi)
+
 ## Official website
 
 - [HotShare official website](https://hotshare.geniusapps.store/)
